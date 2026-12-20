@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faceless-video-tools"
+version = "0.1.0"
+description = "Small ffmpeg helpers for faceless short-form video creators: letterbox to 9:16, loudness normalization, karaoke subtitles, batch rename and compress."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["ffmpeg", "video", "reels", "shorts", "karaoke", "subtitles", "faceless"]
+
+[project.scripts]
+fvt = "faceless_video_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
